@@ -2,7 +2,7 @@
 
 I work with user-centered problem solving using technology. You'll find me in Malmö, Sweden.
 
-I enjoy building things and over the years on GitHub I've pushed 22998 commits, opened 46 issues and submitted 53 PRs. There's currently 32 repositories around here with 2137 stars.
+I enjoy building things and over the years on GitHub I've pushed 23066 commits, opened 46 issues and submitted 53 PRs. There's currently 32 repositories around here with 2137 stars.
 
 Lately I've been spending time in [quickreview](https://github.com/aholstenson/quickreview), [llms-go](https://github.com/aholstenson/llms-go), [kvarn](https://github.com/aholstenson/kvarn), [LevelFourAB/exofind](https://github.com/LevelFourAB/exofind) and [LevelFourAB/syncplane](https://github.com/LevelFourAB/syncplane).
 
